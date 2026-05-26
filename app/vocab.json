@@ -1,0 +1,690 @@
+{
+  "units": [
+    {
+      "n": 1,
+      "label": "Motion (Kinematics)"
+    },
+    {
+      "n": 2,
+      "label": "Forces and Newton's Laws"
+    },
+    {
+      "n": 3,
+      "label": "Momentum and Collisions"
+    },
+    {
+      "n": 4,
+      "label": "Work, Energy, and Power"
+    },
+    {
+      "n": 5,
+      "label": "Thermal Energy and Heat"
+    },
+    {
+      "n": 6,
+      "label": "Waves and Sound"
+    },
+    {
+      "n": 7,
+      "label": "Light and the Electromagnetic Spectrum"
+    },
+    {
+      "n": 8,
+      "label": "Electricity and Magnetism"
+    }
+  ],
+  "cards": [
+    {
+      "id": "u1-distance",
+      "term": "Distance",
+      "definition": "How far an object has traveled, regardless of direction. A scalar quantity, measured in meters (m).",
+      "unit": 1,
+      "unit_label": "Motion (Kinematics)"
+    },
+    {
+      "id": "u1-displacement",
+      "term": "Displacement",
+      "definition": "The straight-line change in position from start to end, including direction. A vector quantity.",
+      "unit": 1,
+      "unit_label": "Motion (Kinematics)"
+    },
+    {
+      "id": "u1-speed",
+      "term": "Speed",
+      "definition": "How fast an object is moving. Speed = distance ÷ time. Scalar, measured in meters per second (m/s).",
+      "unit": 1,
+      "unit_label": "Motion (Kinematics)"
+    },
+    {
+      "id": "u1-velocity",
+      "term": "Velocity",
+      "definition": "The speed of an object in a specific direction. A vector quantity, measured in m/s.",
+      "unit": 1,
+      "unit_label": "Motion (Kinematics)"
+    },
+    {
+      "id": "u1-acceleration",
+      "term": "Acceleration",
+      "definition": "The rate at which an object's velocity changes over time. Measured in meters per second squared (m/s²).",
+      "unit": 1,
+      "unit_label": "Motion (Kinematics)"
+    },
+    {
+      "id": "u1-scalar",
+      "term": "Scalar",
+      "definition": "A quantity that has only magnitude (size), with no direction. Examples: distance, speed, time, mass.",
+      "unit": 1,
+      "unit_label": "Motion (Kinematics)"
+    },
+    {
+      "id": "u1-vector",
+      "term": "Vector",
+      "definition": "A quantity that has both magnitude and direction. Examples: displacement, velocity, acceleration, force.",
+      "unit": 1,
+      "unit_label": "Motion (Kinematics)"
+    },
+    {
+      "id": "u1-free-fall",
+      "term": "Free fall",
+      "definition": "The motion of an object falling under the influence of gravity alone, with no air resistance.",
+      "unit": 1,
+      "unit_label": "Motion (Kinematics)"
+    },
+    {
+      "id": "u1-reference-frame",
+      "term": "Reference frame",
+      "definition": "The point of view, or coordinate system, from which motion is observed and measured.",
+      "unit": 1,
+      "unit_label": "Motion (Kinematics)"
+    },
+    {
+      "id": "u1-magnitude",
+      "term": "Magnitude",
+      "definition": "The size or numerical value of a quantity, without regard to direction.",
+      "unit": 1,
+      "unit_label": "Motion (Kinematics)"
+    },
+    {
+      "id": "u2-force",
+      "term": "Force",
+      "definition": "A push or a pull on an object. Measured in newtons (N).",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-net-force",
+      "term": "Net force",
+      "definition": "The overall force on an object after all individual forces are added together as vectors.",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-newton-n",
+      "term": "Newton (N)",
+      "definition": "The SI unit of force. 1 newton = 1 kg·m/s² (the force needed to accelerate 1 kg by 1 m/s²).",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-friction",
+      "term": "Friction",
+      "definition": "A contact force that opposes the motion of one surface sliding against another.",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-gravity",
+      "term": "Gravity",
+      "definition": "The attractive force between any two objects with mass. On Earth's surface, gravity gives objects an acceleration of about 9.8 m/s² downward.",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-mass",
+      "term": "Mass",
+      "definition": "The amount of matter in an object. Measured in kilograms (kg). Stays the same regardless of location.",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-weight",
+      "term": "Weight",
+      "definition": "The force of gravity acting on an object's mass. Weight = mass × gravitational acceleration (W = mg). Measured in newtons.",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-normal-force",
+      "term": "Normal force",
+      "definition": "The support force exerted by a surface perpendicular to an object resting on it.",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-inertia",
+      "term": "Inertia",
+      "definition": "The tendency of an object to resist changes in its motion. Mass is a measure of inertia.",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-equilibrium",
+      "term": "Equilibrium",
+      "definition": "The state in which all forces on an object are balanced, producing zero net force. The object's velocity does not change.",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-newton-s-first-law",
+      "term": "Newton's first law",
+      "definition": "An object at rest stays at rest, and an object in motion stays in motion at constant velocity, unless acted on by a net external force. Also called the law of inertia.",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-newton-s-second-law",
+      "term": "Newton's second law",
+      "definition": "The net force on an object equals its mass times its acceleration (F = ma). Bigger force gives bigger acceleration; bigger mass gives smaller acceleration for the same force.",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u2-newton-s-third-law",
+      "term": "Newton's third law",
+      "definition": "For every action force, there is an equal and opposite reaction force. Forces always come in pairs acting on different objects.",
+      "unit": 2,
+      "unit_label": "Forces and Newton's Laws"
+    },
+    {
+      "id": "u3-momentum",
+      "term": "Momentum",
+      "definition": "The product of an object's mass and velocity (p = mv). A vector quantity, measured in kg·m/s.",
+      "unit": 3,
+      "unit_label": "Momentum and Collisions"
+    },
+    {
+      "id": "u3-impulse",
+      "term": "Impulse",
+      "definition": "The change in momentum produced by a force acting over time. Impulse = force × time = Δp.",
+      "unit": 3,
+      "unit_label": "Momentum and Collisions"
+    },
+    {
+      "id": "u3-conservation-of-momentum",
+      "term": "Conservation of momentum",
+      "definition": "In a closed system with no external forces, the total momentum before an interaction equals the total momentum after.",
+      "unit": 3,
+      "unit_label": "Momentum and Collisions"
+    },
+    {
+      "id": "u3-elastic-collision",
+      "term": "Elastic collision",
+      "definition": "A collision in which both momentum and kinetic energy are conserved. Objects bounce off without deforming or losing energy to heat or sound.",
+      "unit": 3,
+      "unit_label": "Momentum and Collisions"
+    },
+    {
+      "id": "u3-inelastic-collision",
+      "term": "Inelastic collision",
+      "definition": "A collision in which momentum is conserved but kinetic energy is not. Some energy is converted to heat, sound, or deformation.",
+      "unit": 3,
+      "unit_label": "Momentum and Collisions"
+    },
+    {
+      "id": "u3-recoil",
+      "term": "Recoil",
+      "definition": "The backward motion of an object after it pushes another object forward, such as a gun recoiling after firing a bullet. A direct consequence of momentum conservation.",
+      "unit": 3,
+      "unit_label": "Momentum and Collisions"
+    },
+    {
+      "id": "u4-work",
+      "term": "Work",
+      "definition": "The transfer of energy when a force moves an object through a distance in the direction of the force. Work = force × distance. Measured in joules (J).",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u4-energy",
+      "term": "Energy",
+      "definition": "The ability to do work or cause change. Measured in joules.",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u4-joule-j",
+      "term": "Joule (J)",
+      "definition": "The SI unit of energy and work. 1 joule = 1 newton·meter.",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u4-kinetic-energy",
+      "term": "Kinetic energy",
+      "definition": "The energy an object has because of its motion. KE = ½mv².",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u4-potential-energy",
+      "term": "Potential energy",
+      "definition": "Stored energy that depends on an object's position or condition.",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u4-gravitational-potential-energy",
+      "term": "Gravitational potential energy",
+      "definition": "The energy an object has because of its height above a reference point. GPE = mgh.",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u4-elastic-potential-energy",
+      "term": "Elastic potential energy",
+      "definition": "The energy stored in a stretched or compressed object, such as a spring or rubber band.",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u4-mechanical-energy",
+      "term": "Mechanical energy",
+      "definition": "The total kinetic plus potential energy of an object or system.",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u4-conservation-of-energy",
+      "term": "Conservation of energy",
+      "definition": "Energy cannot be created or destroyed, only transferred or transformed from one form to another. The total energy of a closed system stays constant.",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u4-power",
+      "term": "Power",
+      "definition": "The rate at which work is done or energy is transferred. Power = work ÷ time. Measured in watts (W).",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u4-watt-w",
+      "term": "Watt (W)",
+      "definition": "The SI unit of power. 1 watt = 1 joule per second.",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u4-efficiency",
+      "term": "Efficiency",
+      "definition": "The ratio of useful output energy to total input energy, usually expressed as a percentage. No real machine is 100% efficient because some energy is always lost to friction or heat.",
+      "unit": 4,
+      "unit_label": "Work, Energy, and Power"
+    },
+    {
+      "id": "u5-temperature",
+      "term": "Temperature",
+      "definition": "A measure of the average kinetic energy of the particles in a substance. Measured in degrees Celsius, Fahrenheit, or kelvins.",
+      "unit": 5,
+      "unit_label": "Thermal Energy and Heat"
+    },
+    {
+      "id": "u5-heat",
+      "term": "Heat",
+      "definition": "The transfer of thermal energy from a hotter region to a cooler region. Measured in joules.",
+      "unit": 5,
+      "unit_label": "Thermal Energy and Heat"
+    },
+    {
+      "id": "u5-thermal-energy",
+      "term": "Thermal energy",
+      "definition": "The total kinetic energy of all the particles in a substance.",
+      "unit": 5,
+      "unit_label": "Thermal Energy and Heat"
+    },
+    {
+      "id": "u5-thermal-equilibrium",
+      "term": "Thermal equilibrium",
+      "definition": "The condition reached when two objects in contact have the same temperature, so no net heat flows between them.",
+      "unit": 5,
+      "unit_label": "Thermal Energy and Heat"
+    },
+    {
+      "id": "u5-conduction",
+      "term": "Conduction",
+      "definition": "The transfer of heat through direct contact between particles. Common in solids like metals.",
+      "unit": 5,
+      "unit_label": "Thermal Energy and Heat"
+    },
+    {
+      "id": "u5-convection",
+      "term": "Convection",
+      "definition": "The transfer of heat by the movement of a fluid (liquid or gas), as warmer fluid rises and cooler fluid sinks.",
+      "unit": 5,
+      "unit_label": "Thermal Energy and Heat"
+    },
+    {
+      "id": "u5-radiation",
+      "term": "Radiation",
+      "definition": "The transfer of heat by electromagnetic waves. Does not require a medium and can travel through a vacuum (e.g., sunlight reaching Earth).",
+      "unit": 5,
+      "unit_label": "Thermal Energy and Heat"
+    },
+    {
+      "id": "u5-specific-heat",
+      "term": "Specific heat",
+      "definition": "The amount of energy needed to raise the temperature of 1 kg of a substance by 1 °C. Water has an especially high specific heat.",
+      "unit": 5,
+      "unit_label": "Thermal Energy and Heat"
+    },
+    {
+      "id": "u5-first-law-of-thermodynamics",
+      "term": "First law of thermodynamics",
+      "definition": "Energy is conserved in any thermodynamic process. The change in internal energy equals heat added minus work done by the system.",
+      "unit": 5,
+      "unit_label": "Thermal Energy and Heat"
+    },
+    {
+      "id": "u5-second-law-of-thermodynamics",
+      "term": "Second law of thermodynamics",
+      "definition": "Heat naturally flows from hotter to cooler objects, never the reverse without outside work. The entropy (disorder) of a closed system tends to increase.",
+      "unit": 5,
+      "unit_label": "Thermal Energy and Heat"
+    },
+    {
+      "id": "u6-wave",
+      "term": "Wave",
+      "definition": "A disturbance that transfers energy through matter or space without transferring matter itself.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-mechanical-wave",
+      "term": "Mechanical wave",
+      "definition": "A wave that needs a medium (solid, liquid, or gas) to travel through. Examples: sound, water waves.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-electromagnetic-wave",
+      "term": "Electromagnetic wave",
+      "definition": "A wave made of oscillating electric and magnetic fields that can travel through a vacuum. Examples: light, radio waves, X-rays.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-transverse-wave",
+      "term": "Transverse wave",
+      "definition": "A wave in which the particles of the medium move perpendicular to the direction the wave travels. Examples: light, waves on a rope.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-longitudinal-wave",
+      "term": "Longitudinal wave",
+      "definition": "A wave in which the particles of the medium move parallel to the direction the wave travels. Example: sound.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-amplitude",
+      "term": "Amplitude",
+      "definition": "The maximum displacement of a wave from its rest position. Bigger amplitude means more energy.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-wavelength",
+      "term": "Wavelength",
+      "definition": "The distance between two consecutive matching points on a wave (e.g., crest to crest). Symbol: λ.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-frequency",
+      "term": "Frequency",
+      "definition": "The number of complete wave cycles passing a point per second. Measured in hertz (Hz).",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-period",
+      "term": "Period",
+      "definition": "The time for one complete wave cycle. Period = 1 ÷ frequency.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-hertz-hz",
+      "term": "Hertz (Hz)",
+      "definition": "The SI unit of frequency. 1 Hz = 1 cycle per second.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-wave-speed",
+      "term": "Wave speed",
+      "definition": "How fast a wave travels through a medium. Wave speed = frequency × wavelength (v = fλ).",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-crest",
+      "term": "Crest",
+      "definition": "The highest point of a transverse wave.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-trough",
+      "term": "Trough",
+      "definition": "The lowest point of a transverse wave.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-compression",
+      "term": "Compression",
+      "definition": "The region of a longitudinal wave where the particles are pushed closer together.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-rarefaction",
+      "term": "Rarefaction",
+      "definition": "The region of a longitudinal wave where the particles are spread farther apart.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-pitch",
+      "term": "Pitch",
+      "definition": "How high or low a sound seems. Determined by the frequency of the sound wave.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-loudness",
+      "term": "Loudness",
+      "definition": "How loud a sound seems. Determined by the amplitude of the sound wave. Measured in decibels (dB).",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u6-doppler-effect",
+      "term": "Doppler effect",
+      "definition": "The apparent change in a wave's frequency due to relative motion between the source and the observer. The reason a passing siren shifts pitch.",
+      "unit": 6,
+      "unit_label": "Waves and Sound"
+    },
+    {
+      "id": "u7-reflection",
+      "term": "Reflection",
+      "definition": "The bouncing back of a wave when it hits a surface, like light bouncing off a mirror.",
+      "unit": 7,
+      "unit_label": "Light and the Electromagnetic Spectrum"
+    },
+    {
+      "id": "u7-refraction",
+      "term": "Refraction",
+      "definition": "The bending of a wave as it passes from one medium into another with a different speed. Why a straw in water appears bent.",
+      "unit": 7,
+      "unit_label": "Light and the Electromagnetic Spectrum"
+    },
+    {
+      "id": "u7-diffraction",
+      "term": "Diffraction",
+      "definition": "The bending or spreading of waves as they pass around an obstacle or through a narrow opening.",
+      "unit": 7,
+      "unit_label": "Light and the Electromagnetic Spectrum"
+    },
+    {
+      "id": "u7-interference",
+      "term": "Interference",
+      "definition": "The interaction of two or more waves that meet in the same place, combining either to amplify (constructive) or cancel (destructive) each other.",
+      "unit": 7,
+      "unit_label": "Light and the Electromagnetic Spectrum"
+    },
+    {
+      "id": "u7-electromagnetic-spectrum",
+      "term": "Electromagnetic spectrum",
+      "definition": "The full range of electromagnetic waves, ordered by frequency and wavelength: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
+      "unit": 7,
+      "unit_label": "Light and the Electromagnetic Spectrum"
+    },
+    {
+      "id": "u7-visible-light",
+      "term": "Visible light",
+      "definition": "The narrow band of the electromagnetic spectrum that the human eye can detect, from red (~700 nm) to violet (~400 nm).",
+      "unit": 7,
+      "unit_label": "Light and the Electromagnetic Spectrum"
+    },
+    {
+      "id": "u7-infrared",
+      "term": "Infrared",
+      "definition": "Electromagnetic radiation with wavelengths longer than visible light. Felt as heat.",
+      "unit": 7,
+      "unit_label": "Light and the Electromagnetic Spectrum"
+    },
+    {
+      "id": "u7-ultraviolet",
+      "term": "Ultraviolet",
+      "definition": "Electromagnetic radiation with wavelengths shorter than visible light. Can cause sunburn and damage DNA.",
+      "unit": 7,
+      "unit_label": "Light and the Electromagnetic Spectrum"
+    },
+    {
+      "id": "u7-photon",
+      "term": "Photon",
+      "definition": "A particle (quantum) of electromagnetic energy. Light behaves as both waves and particles.",
+      "unit": 7,
+      "unit_label": "Light and the Electromagnetic Spectrum"
+    },
+    {
+      "id": "u8-electric-charge",
+      "term": "Electric charge",
+      "definition": "A property of matter that causes it to experience electric force. Two types: positive and negative.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-coulomb-c",
+      "term": "Coulomb (C)",
+      "definition": "The SI unit of electric charge.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-electric-current",
+      "term": "Electric current",
+      "definition": "The flow of electric charge through a conductor. Measured in amperes (A).",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-ampere-a",
+      "term": "Ampere (A)",
+      "definition": "The SI unit of electric current. 1 ampere = 1 coulomb per second.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-voltage",
+      "term": "Voltage",
+      "definition": "The electric potential difference between two points that pushes current through a circuit. Measured in volts (V).",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-volt-v",
+      "term": "Volt (V)",
+      "definition": "The SI unit of voltage. 1 volt = 1 joule per coulomb.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-resistance",
+      "term": "Resistance",
+      "definition": "The opposition to the flow of electric current in a material. Measured in ohms (Ω).",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-ohm-s-law",
+      "term": "Ohm's law",
+      "definition": "The relationship V = IR. Voltage equals current times resistance. Doubling the voltage doubles the current, if resistance stays the same.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-series-circuit",
+      "term": "Series circuit",
+      "definition": "A circuit in which components are connected end to end in a single loop, so the same current flows through each component.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-parallel-circuit",
+      "term": "Parallel circuit",
+      "definition": "A circuit in which components are connected on separate branches, so each component gets the full voltage and current can take more than one path.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-conductor",
+      "term": "Conductor",
+      "definition": "A material through which electric charge flows easily, such as copper or aluminum.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-insulator",
+      "term": "Insulator",
+      "definition": "A material that resists the flow of electric charge, such as rubber, glass, or dry wood.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-magnetic-field",
+      "term": "Magnetic field",
+      "definition": "The region around a magnet or moving charge in which a magnetic force can be detected.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-electromagnet",
+      "term": "Electromagnet",
+      "definition": "A magnet made by passing electric current through a coil of wire, often wrapped around an iron core. Strength can be turned on or off.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    },
+    {
+      "id": "u8-electromagnetic-induction",
+      "term": "Electromagnetic induction",
+      "definition": "The process of generating an electric current in a conductor by changing the magnetic field around it. The basis of how generators work.",
+      "unit": 8,
+      "unit_label": "Electricity and Magnetism"
+    }
+  ],
+  "total": 93
+}

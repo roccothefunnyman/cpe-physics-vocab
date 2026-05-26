@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9th Grade CPE Physics Vocab Flashcards</title>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark"></div>
+      <div class="brand-text">CPE Physics Vocab</div>
+    </div>
+    <div class="top-actions">
+      <button id="shuffle-btn" class="ghost-btn" type="button" title="Reshuffle the active deck">Shuffle</button>
+      <button id="reset-btn" class="ghost-btn" type="button" title="Clear known / review marks for all cards">Reset progress</button>
+      <button id="theme-toggle" class="ghost-btn" type="button" title="Toggle light or dark mode">Light mode</button>
+    </div>
+  </header>
+
+  <section class="filter-block">
+    <div class="filter-label">Decks</div>
+    <div id="unit-chips" class="unit-chips"></div>
+  </section>
+
+  <section class="progress-block">
+    <div class="progress-row">
+      <div class="progress-label">
+        <span id="progress-position">0 / 0</span>
+        <span class="progress-detail">
+          <span class="dot dot-good"></span><span id="known-count">0</span> known
+          <span class="dot dot-bad"></span><span id="review-count">0</span> review
+          <span class="dot dot-neutral"></span><span id="unseen-count">0</span> unseen
+        </span>
+      </div>
+      <div class="progress-bar">
+        <div class="seg seg-correct" id="fill-known"></div>
+        <div class="seg seg-wrong" id="fill-review"></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="stage">
+    <div id="card" class="card" tabindex="0" aria-live="polite">
+      <div class="card-inner">
+        <div class="card-face card-front">
+          <div class="card-meta" id="card-unit">Unit</div>
+          <div class="card-term" id="card-term">Loading…</div>
+          <div class="card-hint">Tap card or press <kbd>Space</kbd> to flip</div>
+        </div>
+        <div class="card-face card-back">
+          <div class="card-meta" id="card-back-unit">Unit</div>
+          <div class="card-definition" id="card-definition"></div>
+          <div class="card-hint">Tap again to flip back</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <button id="review-btn" class="btn btn-review" type="button" title="Need more review (Left arrow)">
+      <span class="btn-key">←</span> Review again
+    </button>
+    <button id="skip-btn" class="btn btn-tertiary" type="button" title="Skip (Down arrow)">Skip</button>
+    <button id="known-btn" class="btn btn-known" type="button" title="Got it (Right arrow)">
+      Got it <span class="btn-key">→</span>
+    </button>
+    <div class="footer-meta">
+      <span class="kbd-hint">
+        <kbd>Space</kbd> flip · <kbd>←</kbd> review · <kbd>→</kbd> known · <kbd>↓</kbd> skip
+      </span>
+    </div>
+  </footer>
+</div>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
